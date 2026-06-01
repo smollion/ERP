@@ -1,0 +1,30 @@
+{
+  "pages": [
+    { "path": "pages/login/index", "style": { "navigationBarTitleText": "登录" } },
+    { "path": "pages/dashboard/index", "style": { "navigationBarTitleText": "首页" } },
+    { "path": "pages/inventory/index", "style": { "navigationBarTitleText": "库存查询", "enablePullDownRefresh": true } },
+    { "path": "pages/purchase/index", "style": { "navigationBarTitleText": "采购入库", "enablePullDownRefresh": true } },
+    { "path": "pages/shipping/index", "style": { "navigationBarTitleText": "发货管理", "enablePullDownRefresh": true } },
+    { "path": "pages/production/index", "style": { "navigationBarTitleText": "生产领料", "enablePullDownRefresh": true } },
+    { "path": "pages/bom/index", "style": { "navigationBarTitleText": "BOM管理", "enablePullDownRefresh": true } },
+    { "path": "pages/master-data/index", "style": { "navigationBarTitleText": "主数据", "enablePullDownRefresh": true } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "ERP进销存",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f5f5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1890ff",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      { "pagePath": "pages/dashboard/index", "text": "首页", "iconPath": "static/tab-home.png", "selectedIconPath": "static/tab-home-active.png" },
+      { "pagePath": "pages/inventory/index", "text": "库存", "iconPath": "static/tab-inventory.png", "selectedIconPath": "static/tab-inventory-active.png" },
+      { "pagePath": "pages/purchase/index", "text": "采购", "iconPath": "static/tab-purchase.png", "selectedIconPath": "static/tab-purchase-active.png" },
+      { "pagePath": "pages/shipping/index", "text": "发货", "iconPath": "static/tab-shipping.png", "selectedIconPath": "static/tab-shipping-active.png" }
+    ]
+  }
+}

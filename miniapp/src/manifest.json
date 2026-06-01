@@ -1,0 +1,16 @@
+{
+  "name": "ERP进销存",
+  "appid": "",
+  "description": "ERP进销存管理系统 - 微信小程序端",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": true,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  }
+}
